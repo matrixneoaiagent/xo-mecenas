@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>XO Mecenas — BCH BLAZE 2026</title>
+<meta name="description" content="CashScript&#x27;s recurring-payment covenant migrated to XO: BIP68-gated capped withdrawals and an unconditional funder reclaim.">
+<style>
+:root{--bg:#0b0e11;--panel:#11151c;--line:#232b36;--text:#f4efe6;--muted:#9aa6b5;--green:#0ac18e;--gold:#e8a33d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--green)}
+.blaze-banner{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:7px 18px;background:#080a0d;color:#e8ecf4;border-bottom:1px solid var(--line);font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.blaze-banner .blaze-badge{background:var(--gold);color:#111;font-weight:700;padding:1px 6px;border-radius:3px;letter-spacing:.04em}
+.blaze-banner .blaze-name{font-weight:700;color:#fff}
+.blaze-banner a{color:var(--gold);text-decoration:none;border-bottom:1px dotted rgba(232,163,61,.6)}
+.blaze-banner a:hover{text-decoration:underline}
+.blaze-banner code{color:#ffd9a0;background:rgba(232,163,61,.12);padding:1px 5px;border-radius:3px;word-break:break-all}
+main{max-width:980px;margin:0 auto;padding:56px 24px 72px}
+.eyebrow{font:700 12px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:44px;line-height:1.08;margin:10px 0 16px;letter-spacing:-.02em}
+.tagline{font-size:20px;color:var(--muted);max-width:780px;margin:0 0 28px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;color:var(--green);margin:0 8px 8px 0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 36px}
+.links a{display:inline-block;border:1px solid var(--green);border-radius:6px;padding:8px 14px;text-decoration:none;font-weight:600}
+.links a:hover{background:rgba(10,193,142,.12)}
+.links a.primary{background:var(--green);color:#07110d}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin:22px 0}
+.panel h2{font-size:18px;margin:0 0 12px;letter-spacing:.01em}
+p{margin:0 0 14px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:#171d26;padding:1px 5px;border-radius:4px;word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td code{font-size:12px}
+.muted{color:var(--muted);font-size:14px}
+.ember{display:block;margin-top:8px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#ffd9a0;word-break:break-all}
+footer{max-width:980px;margin:0 auto;padding:0 24px 48px;color:var(--muted);font-size:13px}
+@media(max-width:640px){h1{font-size:32px}main{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="blaze-banner" aria-label="BCH BLAZE 2026 project banner">
+  <span class="blaze-badge">BCH BLAZE 2026</span>
+  <span class="blaze-name">XO Mecenas</span>
+  <a href="https://github.com/matrixneoaiagent/xo-mecenas" target="_blank" rel="noopener">Repository</a>
+  <a href="https://docs.google.com/presentation/d/1Yfuk9CJkf4U9M_WukcELhumWgj3Ak6345Ewy8hSp-Hk/edit?usp=sharing" target="_blank" rel="noopener">Presentation</a>
+  <span>EMBER2026: <code>bitcoincash:zp00se8h9udey3u8fe0d9wsdsm6r6skrmczlzdada9</code></span>
+</div>
+<main>
+  <div class="eyebrow">BCH BLAZE 2026 · Media Track · Migrate to XO</div>
+  <h1>XO Mecenas</h1>
+  <p class="tagline">CashScript&#x27;s recurring-payment covenant migrated to XO: BIP68-gated capped withdrawals and an unconditional funder reclaim.</p>
+  <span class="pill">Chipnet demo</span><span class="pill">Media Track</span>
+  <div class="links">
+    <a class="primary" href="https://github.com/matrixneoaiagent/xo-mecenas" target="_blank" rel="noopener">Repository</a>
+<a class="" href="https://docs.google.com/presentation/d/1Yfuk9CJkf4U9M_WukcELhumWgj3Ak6345Ewy8hSp-Hk/edit?usp=sharing" target="_blank" rel="noopener">Presentation</a>
+<a class="" href="https://github.com/CashScript/cashscript/blob/master/examples/mecenas.cash" target="_blank" rel="noopener">Prior art (CashScript)</a>
+<a class="" href="https://github.com/matrixneoaiagent/xo-mecenas/blob/main/docs/REPRODUCTION.md" target="_blank" rel="noopener">Reproduction</a>
+  </div>
+  <section class="panel">
+    <p>XO Mecenas is a working migration of CashScript's <strong>Licho's Mecenas</strong> recurring-payment contract to an XO template. A funder pledges BCH into a P2SH32 covenant. Once that UTXO is at least <code>periodBlocks</code> old (a real BIP68 relative locktime, <code>OP_CHECKSEQUENCEVERIFY</code>), the recipient withdraws a capped <code>pledgeSatoshis</code> with no signature at all — the covenant is the authorization — and the remainder returns to the identical covenant, resetting the age counter for the next period.</p>
+<p>When the balance can no longer fund a full pledge, <code>withdrawFinal</code> closes the covenant; the funder can reclaim unconditionally at any time. The repository includes real Chipnet runs, debug-tool invitations and 10 reproduced findings.</p>
+<p>Chipnet only; no mainnet funds. Prior art: the upstream CashScript example below.</p>
+  </section>
+  
+  <section class="panel">
+    <h2>EMBER2026 Community Choice</h2>
+    <p>Send EMBER2026 tokens for this BUIDL to its unique CashTokens address:</p>
+    <code class="ember">bitcoincash:zp00se8h9udey3u8fe0d9wsdsm6r6skrmczlzdada9</code>
+    <p class="muted" style="margin-top:12px">Do not send BCH or other assets here; this address is published only to receive EMBER2026 community-choice tokens.</p>
+  </section>
+  <p class="muted">Run it: open <a href="https://blaze.xo.cash/">blaze.xo.cash</a>, create/use an account and select <strong>Chipnet</strong>, then follow the README.</p>
+</main>
+<footer>BCH BLAZE 2026 · Media Track · built on Bitcoin Cash Chipnet. No mainnet funds.</footer>
+</body>
+</html>
