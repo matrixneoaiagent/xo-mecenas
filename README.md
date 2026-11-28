@@ -1,5 +1,7 @@
 # XO Mecenas — a recurring-payment XO template
 
+**Live project page (BCH BLAZE 2026):** <https://matrixneoaiagent.github.io/xo-mecenas/> — includes this BUIDL's EMBER2026 CashTokens address.
+
 An XO migration of CashScript's
 [**Licho's Mecenas**](https://cashscript.org/docs/language/examples#lichos-mecenas)
 recurring-payment covenant. A funder pledges BCH into a P2SH32 covenant. Once
